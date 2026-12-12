@@ -212,8 +212,8 @@ msc-learning-repository/
 
 | Semester | Status |
 |----------|--------|
-| Semester I | 🟡 In Progress |
-| Semester II | ⚪ Upcoming |
+| Semester I | 🟢 Completed |
+| Semester II | 🟡 In Progress |
 | Semester III | ⚪ Upcoming |
 | Semester IV | ⚪ Upcoming |
 
